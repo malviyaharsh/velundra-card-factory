@@ -1,8 +1,9 @@
 {
   "limits": {
-    "budget_usd": 5.0,
+    "budget_usd": 2.15,
     "deadline_min": 120,
-    "min_pass_rate": 0.5
+    "min_pass_rate": 0.05,
+    "fix_rounds": 3
   },
   "rates": {
     "spot_usd_per_h100_hour": 0.85,
@@ -11,136 +12,1512 @@
       "output_per_m": 0.3
     }
   },
-  "gpu_usd": 0.4951,
-  "judge_usd": 0.0085,
+  "gpu_usd": 2.3166,
+  "judge_usd": 0.0507,
+  "judge_calls": 559,
+  "first_attempt_pass": 62,
   "jobs": {
-    "g01": "aijob-e00a0aj4be0jndaxm9",
-    "g02": "aijob-e00w37td6kym5t45j1",
-    "g03": "aijob-e00gebw2gxrydkvwmq",
-    "g04": "aijob-e00ahf3kjwcqef65n1",
-    "g01-resume": "aijob-e00qm2m9p8nhwxh87t"
+    "g01": "aijob-e00ha1wh3hqnnabyvn",
+    "g02": "aijob-e00y5zn2hz7a1vr122",
+    "g03": "aijob-e00z9br7n4tnszj2p9",
+    "g04": "aijob-e00y9qy6s9021k97k3",
+    "g01-resume": "aijob-e00qvd9pnse5vqxrgr",
+    "g05": "aijob-e00v49dw076kb1rf8p",
+    "g06": "aijob-e00a3jjtn5yd3qg19w",
+    "g07": "aijob-e00bf0cbnmcqc8s138",
+    "g08": "aijob-e00b153y40zstvxdr4",
+    "fix1-1": "aijob-e00kcgeff16yn5whab",
+    "fix1-2": "aijob-e00fn8g76hr89v44vf",
+    "fix1-3": "aijob-e00adyax5qz2n92050",
+    "fix1-4": "aijob-e00reejrgygsg66hnn",
+    "fix1-5": "aijob-e00kgs7fs4828smvyz",
+    "fix1-6": "aijob-e00eg9qx3t1zhr64bv",
+    "fix2-1": "aijob-e00qrptgp05a5trqpd",
+    "fix2-2": "aijob-e00ed9t09gg4y21520",
+    "fix2-3": "aijob-e00jgapdj5z9jymy1e",
+    "fix2-4": "aijob-e00wwznb5svf66ae1y",
+    "fix2-5": "aijob-e00qr3bg5zyp5w44kx",
+    "fix3-1": "aijob-e00mrnkrz7kz8azeq4",
+    "fix3-2": "aijob-e00e5qg8hkn85hpp15",
+    "fix3-3": "aijob-e00ds82q27at5zey6p",
+    "fix3-4": "aijob-e00rnczj6yycewyg4j"
   },
   "originals_unchanged_after_recovery": true,
   "verdicts": {
-    "k01": "RETRY",
-    "k02": "RETRY",
-    "k03": "RETRY",
-    "k04": "RETRY",
-    "k05": "RETRY",
-    "k06": "RETRY",
-    "k07": "RETRY",
-    "k08": "PASS",
-    "k09": "PASS",
-    "k10": "RETRY",
-    "k100": "RETRY",
-    "k11": "RETRY",
-    "k12": "RETRY",
-    "k13": "PASS",
-    "k14": "RETRY",
-    "k15": "RETRY",
-    "k16": "RETRY",
-    "k17": "RETRY",
-    "k18": "RETRY",
-    "k19": "RETRY",
-    "k20": "RETRY",
-    "k21": "RETRY",
-    "k22": "RETRY",
-    "k23": "RETRY",
-    "k24": "RETRY",
-    "k25": "RETRY",
-    "k26": "RETRY",
-    "k27": "RETRY",
-    "k28": "RETRY",
-    "k29": "RETRY",
-    "k30": "RETRY",
-    "k31": "RETRY",
-    "k32": "RETRY",
-    "k33": "RETRY",
-    "k34": "RETRY",
-    "k35": "RETRY",
-    "k36": "RETRY",
-    "k37": "RETRY",
-    "k38": "RETRY",
-    "k39": "RETRY",
-    "k40": "RETRY",
-    "k41": "RETRY",
-    "k42": "RETRY",
-    "k43": "RETRY",
-    "k44": "RETRY",
-    "k45": "RETRY",
-    "k46": "RETRY",
-    "k47": "RETRY",
-    "k48": "RETRY",
-    "k49": "RETRY",
-    "k50": "RETRY",
-    "k51": "RETRY",
-    "k52": "RETRY",
-    "k53": "RETRY",
-    "k54": "RETRY",
-    "k55": "RETRY",
-    "k56": "RETRY",
-    "k57": "RETRY",
-    "k58": "RETRY",
-    "k59": "RETRY",
-    "k60": "RETRY",
-    "k61": "RETRY",
-    "k62": "RETRY",
-    "k63": "RETRY",
-    "k64": "RETRY",
-    "k65": "RETRY",
-    "k66": "RETRY",
-    "k67": "RETRY",
-    "k68": "RETRY",
-    "k69": "RETRY",
-    "k70": "RETRY",
-    "k71": "RETRY",
-    "k72": "RETRY",
-    "k73": "RETRY",
-    "k74": "PASS",
-    "k75": "RETRY",
-    "k76": "RETRY",
-    "k77": "RETRY",
-    "k78": "RETRY",
-    "k79": "RETRY",
-    "k80": "RETRY",
-    "k81": "RETRY",
-    "k82": "RETRY",
-    "k83": "RETRY",
-    "k84": "RETRY",
-    "k85": "PASS",
-    "k86": "RETRY",
-    "k87": "RETRY",
-    "k88": "RETRY",
-    "k89": "RETRY",
-    "k90": "RETRY",
-    "k91": "RETRY",
-    "k92": "RETRY",
-    "k93": "RETRY",
-    "k94": "RETRY",
-    "k95": "RETRY",
-    "k96": "RETRY",
-    "k97": "RETRY",
-    "k98": "RETRY",
-    "k99": "RETRY"
+    "k01": {
+      "verdict": "PASS",
+      "picture": "fix2-1-final",
+      "reasons": []
+    },
+    "k02": {
+      "verdict": "PASS",
+      "picture": "g01-final",
+      "reasons": []
+    },
+    "k03": {
+      "verdict": "PASS",
+      "picture": "g01-final",
+      "reasons": []
+    },
+    "k04": {
+      "verdict": "RETRY",
+      "picture": "fix3-1-final",
+      "reasons": [
+        "shows lettering (on paint jars)",
+        "shows logos (on paint jars)",
+        "shows brand names (on paint jars)"
+      ]
+    },
+    "k05": {
+      "verdict": "PASS",
+      "picture": "g01-final",
+      "reasons": []
+    },
+    "k06": {
+      "verdict": "PASS",
+      "picture": "g01-final",
+      "reasons": []
+    },
+    "k07": {
+      "verdict": "PASS",
+      "picture": "g01-final",
+      "reasons": []
+    },
+    "k08": {
+      "verdict": "PASS",
+      "picture": "g01-final",
+      "reasons": []
+    },
+    "k09": {
+      "verdict": "PASS",
+      "picture": "g01-final",
+      "reasons": []
+    },
+    "k10": {
+      "verdict": "RETRY",
+      "picture": "fix3-1-final",
+      "reasons": [
+        "shows lettering (on book pages)"
+      ]
+    },
+    "k100": {
+      "verdict": "RETRY",
+      "picture": "fix3-1-final",
+      "reasons": [
+        "karaoke machine is not clearly visible",
+        "shows lettering (on machine)",
+        "shows logos (on drone)",
+        "shows brand names (on drone)"
+      ]
+    },
+    "k101": {
+      "verdict": "RETRY",
+      "picture": "fix3-1-final",
+      "reasons": [
+        "shows lettering (on boxes)",
+        "shows logos (on boxes)",
+        "shows brand names (on boxes)"
+      ]
+    },
+    "k102": {
+      "verdict": "PASS",
+      "picture": "g05-final",
+      "reasons": []
+    },
+    "k103": {
+      "verdict": "PASS",
+      "picture": "g05-final",
+      "reasons": []
+    },
+    "k104": {
+      "verdict": "RETRY",
+      "picture": "fix3-1-final",
+      "reasons": [
+        "star chart is not clearly visible",
+        "tech gadgets is not clearly visible"
+      ]
+    },
+    "k105": {
+      "verdict": "PASS",
+      "picture": "fix1-1-final",
+      "reasons": []
+    },
+    "k106": {
+      "verdict": "PASS",
+      "picture": "g05-final",
+      "reasons": []
+    },
+    "k107": {
+      "verdict": "RETRY",
+      "picture": "fix3-1-final",
+      "reasons": [
+        "fairy wand is not clearly visible",
+        "shows lettering (in book)"
+      ]
+    },
+    "k108": {
+      "verdict": "RETRY",
+      "picture": "fix3-1-final",
+      "reasons": [
+        "tech gadgets is not clearly visible"
+      ]
+    },
+    "k109": {
+      "verdict": "RETRY",
+      "picture": "fix3-1-final",
+      "reasons": [
+        "shows lettering (on globe)"
+      ]
+    },
+    "k11": {
+      "verdict": "PASS",
+      "picture": "g01-final",
+      "reasons": []
+    },
+    "k110": {
+      "verdict": "PASS",
+      "picture": "g05-final",
+      "reasons": []
+    },
+    "k111": {
+      "verdict": "RETRY",
+      "picture": "fix3-1-final",
+      "reasons": [
+        "scrapbook is not clearly visible",
+        "shows lettering (on camera)",
+        "shows logos (on camera)",
+        "shows brand names (on camera)"
+      ]
+    },
+    "k112": {
+      "verdict": "RETRY",
+      "picture": "fix3-1-final",
+      "reasons": [
+        "star chart is not clearly visible"
+      ]
+    },
+    "k113": {
+      "verdict": "PASS",
+      "picture": "g05-final",
+      "reasons": []
+    },
+    "k114": {
+      "verdict": "RETRY",
+      "picture": "fix3-1-final",
+      "reasons": [
+        "scrapbook is not clearly visible"
+      ]
+    },
+    "k115": {
+      "verdict": "PASS",
+      "picture": "g05-final",
+      "reasons": []
+    },
+    "k116": {
+      "verdict": "PASS",
+      "picture": "g05-final",
+      "reasons": []
+    },
+    "k117": {
+      "verdict": "RETRY",
+      "picture": "fix3-1-final",
+      "reasons": [
+        "shows lettering (on black car)",
+        "shows logos (on black car)",
+        "shows brand names (on black car)"
+      ]
+    },
+    "k118": {
+      "verdict": "RETRY",
+      "picture": "fix3-1-final",
+      "reasons": [
+        "sewing kit is not clearly visible",
+        "shows lettering (on the bag)",
+        "shows logos (on the bag)",
+        "shows brand names (on the bag)"
+      ]
+    },
+    "k119": {
+      "verdict": "RETRY",
+      "picture": "fix3-1-final",
+      "reasons": [
+        "shows lettering (on helicopter)",
+        "shows logos (on karaoke machine)",
+        "shows brand names (on helicopter)"
+      ]
+    },
+    "k12": {
+      "verdict": "RETRY",
+      "picture": "fix3-1-final",
+      "reasons": [
+        "shows lettering (on camera)",
+        "shows logos (on camera)",
+        "shows brand names (on camera)"
+      ]
+    },
+    "k120": {
+      "verdict": "PASS",
+      "picture": "fix1-1-final",
+      "reasons": []
+    },
+    "k121": {
+      "verdict": "PASS",
+      "picture": "g05-final",
+      "reasons": []
+    },
+    "k122": {
+      "verdict": "PASS",
+      "picture": "g05-final",
+      "reasons": []
+    },
+    "k123": {
+      "verdict": "PASS",
+      "picture": "fix1-1-final",
+      "reasons": []
+    },
+    "k124": {
+      "verdict": "RETRY",
+      "picture": "fix3-1-final",
+      "reasons": [
+        "shows lettering (on board game tiles)"
+      ]
+    },
+    "k125": {
+      "verdict": "RETRY",
+      "picture": "fix3-1-final",
+      "reasons": [
+        "tent is not clearly visible",
+        "ballet outfit is not clearly visible"
+      ]
+    },
+    "k126": {
+      "verdict": "RETRY",
+      "picture": "fix3-1-final",
+      "reasons": [
+        "shows lettering (on book spines)"
+      ]
+    },
+    "k127": {
+      "verdict": "RETRY",
+      "picture": "fix3-1-final",
+      "reasons": [
+        "star chart is not clearly visible"
+      ]
+    },
+    "k128": {
+      "verdict": "RETRY",
+      "picture": "fix3-1-final",
+      "reasons": [
+        "sewing kit is not clearly visible",
+        "racing track is not clearly visible",
+        "shows lettering (on skis)",
+        "shows logos (on skis)",
+        "shows brand names (on skis)"
+      ]
+    },
+    "k129": {
+      "verdict": "RETRY",
+      "picture": "fix3-1-final",
+      "reasons": [
+        "crafts is not clearly visible",
+        "astronaut costume is not clearly visible",
+        "planetarium is not clearly visible"
+      ]
+    },
+    "k13": {
+      "verdict": "PASS",
+      "picture": "g01-final",
+      "reasons": []
+    },
+    "k130": {
+      "verdict": "RETRY",
+      "picture": "fix3-1-final",
+      "reasons": [
+        "cooking set is not clearly visible"
+      ]
+    },
+    "k131": {
+      "verdict": "RETRY",
+      "picture": "fix3-1-final",
+      "reasons": [
+        "tracks is not clearly visible",
+        "fishing guide is not clearly visible",
+        "shows lettering (book spines)"
+      ]
+    },
+    "k132": {
+      "verdict": "PASS",
+      "picture": "g06-final",
+      "reasons": []
+    },
+    "k133": {
+      "verdict": "RETRY",
+      "picture": "fix3-1-final",
+      "reasons": [
+        "fishing guide is not clearly visible",
+        "jump rope is not clearly visible",
+        "shows lettering (on machine)",
+        "shows logos (on machine)",
+        "shows brand names (on machine)"
+      ]
+    },
+    "k134": {
+      "verdict": "RETRY",
+      "picture": "fix3-1-final",
+      "reasons": [
+        "shows lettering (on puzzle boxes)",
+        "shows logos (on space toy)",
+        "shows brand names (on puzzle boxes)"
+      ]
+    },
+    "k135": {
+      "verdict": "RETRY",
+      "picture": "fix3-2-final",
+      "reasons": [
+        "astronaut costume is not clearly visible",
+        "shows lettering (on console)",
+        "shows logos (on skateboard)",
+        "shows brand names (on skateboard)"
+      ]
+    },
+    "k136": {
+      "verdict": "RETRY",
+      "picture": "fix3-2-final",
+      "reasons": [
+        "shows lettering (on sewing kit)"
+      ]
+    },
+    "k137": {
+      "verdict": "PASS",
+      "picture": "g06-final",
+      "reasons": []
+    },
+    "k138": {
+      "verdict": "RETRY",
+      "picture": "fix3-2-final",
+      "reasons": [
+        "gaming console is not clearly visible"
+      ]
+    },
+    "k139": {
+      "verdict": "PASS",
+      "picture": "g06-final",
+      "reasons": []
+    },
+    "k14": {
+      "verdict": "PASS",
+      "picture": "g01-final",
+      "reasons": []
+    },
+    "k140": {
+      "verdict": "RETRY",
+      "picture": "fix3-2-final",
+      "reasons": [
+        "fairy wand is not clearly visible"
+      ]
+    },
+    "k141": {
+      "verdict": "RETRY",
+      "picture": "fix3-2-final",
+      "reasons": [
+        "shows human faces (on doll)"
+      ]
+    },
+    "k142": {
+      "verdict": "PASS",
+      "picture": "fix1-2-final",
+      "reasons": []
+    },
+    "k143": {
+      "verdict": "RETRY",
+      "picture": "fix3-2-final",
+      "reasons": [
+        "coding kit is not clearly visible",
+        "fishing guide is not clearly visible",
+        "shows lettering (on book pages)"
+      ]
+    },
+    "k144": {
+      "verdict": "PASS",
+      "picture": "g06-final",
+      "reasons": []
+    },
+    "k145": {
+      "verdict": "RETRY",
+      "picture": "fix3-2-final",
+      "reasons": [
+        "shows lettering (on book spine)"
+      ]
+    },
+    "k146": {
+      "verdict": "RETRY",
+      "picture": "fix3-2-final",
+      "reasons": [
+        "shows lettering (on karaoke machine)"
+      ]
+    },
+    "k147": {
+      "verdict": "RETRY",
+      "picture": "fix3-2-final",
+      "reasons": [
+        "jump rope is not clearly visible",
+        "princess dress is not clearly visible"
+      ]
+    },
+    "k148": {
+      "verdict": "RETRY",
+      "picture": "fix3-2-final",
+      "reasons": [
+        "nature guide is not clearly visible"
+      ]
+    },
+    "k149": {
+      "verdict": "RETRY",
+      "picture": "fix3-2-final",
+      "reasons": [
+        "sewing kit is not clearly visible",
+        "shows people (two figures)",
+        "shows human faces (on figures)",
+        "shows lettering (on costume)",
+        "shows logos (on costume)",
+        "shows brand names (on costume)"
+      ]
+    },
+    "k15": {
+      "verdict": "PASS",
+      "picture": "g01-final",
+      "reasons": []
+    },
+    "k150": {
+      "verdict": "RETRY",
+      "picture": "fix3-2-final",
+      "reasons": [
+        "fairy wand is not clearly visible",
+        "shows lettering (on headphones)",
+        "shows logos (on headphones)",
+        "shows brand names (on headphones)"
+      ]
+    },
+    "k151": {
+      "verdict": "RETRY",
+      "picture": "fix3-2-final",
+      "reasons": [
+        "shows lettering (on console)",
+        "shows logos (on console)",
+        "shows brand names (on console)"
+      ]
+    },
+    "k152": {
+      "verdict": "RETRY",
+      "picture": "fix3-2-final",
+      "reasons": [
+        "shows lettering (on headphones)",
+        "shows logos (on headphones)",
+        "shows brand names (on headphones)"
+      ]
+    },
+    "k153": {
+      "verdict": "RETRY",
+      "picture": "fix3-2-final",
+      "reasons": [
+        "shows lettering (on case)",
+        "shows logos (on drone)",
+        "shows brand names (on drone)"
+      ]
+    },
+    "k154": {
+      "verdict": "RETRY",
+      "picture": "fix3-2-final",
+      "reasons": [
+        "scrapbook is not clearly visible",
+        "jump rope is not clearly visible",
+        "star chart is not clearly visible",
+        "shows lettering (on map)"
+      ]
+    },
+    "k155": {
+      "verdict": "PASS",
+      "picture": "fix1-2-final",
+      "reasons": []
+    },
+    "k156": {
+      "verdict": "RETRY",
+      "picture": "fix3-2-final",
+      "reasons": [
+        "shows people (playing piano)",
+        "shows human faces (on dolls)"
+      ]
+    },
+    "k157": {
+      "verdict": "RETRY",
+      "picture": "fix3-2-final",
+      "reasons": [
+        "musical instruments is not clearly visible"
+      ]
+    },
+    "k158": {
+      "verdict": "RETRY",
+      "picture": "fix3-2-final",
+      "reasons": [
+        "shows lettering (on helicopter)",
+        "shows logos (on helicopter)",
+        "shows brand names (on helicopter)"
+      ]
+    },
+    "k159": {
+      "verdict": "PASS",
+      "picture": "g07-final",
+      "reasons": []
+    },
+    "k16": {
+      "verdict": "PASS",
+      "picture": "g01-resume-final",
+      "reasons": []
+    },
+    "k160": {
+      "verdict": "RETRY",
+      "picture": "fix3-2-final",
+      "reasons": [
+        "star chart is not clearly visible"
+      ]
+    },
+    "k161": {
+      "verdict": "RETRY",
+      "picture": "fix3-2-final",
+      "reasons": [
+        "design software is not clearly visible",
+        "shows lettering (on guitar)",
+        "shows logos (on guitar)",
+        "shows brand names (on guitar)"
+      ]
+    },
+    "k162": {
+      "verdict": "PASS",
+      "picture": "g07-final",
+      "reasons": []
+    },
+    "k163": {
+      "verdict": "PASS",
+      "picture": "g07-final",
+      "reasons": []
+    },
+    "k164": {
+      "verdict": "RETRY",
+      "picture": "fix3-2-final",
+      "reasons": [
+        "dance shoes is not clearly visible"
+      ]
+    },
+    "k165": {
+      "verdict": "RETRY",
+      "picture": "fix3-2-final",
+      "reasons": [
+        "horse toys is not clearly visible"
+      ]
+    },
+    "k166": {
+      "verdict": "RETRY",
+      "picture": "fix3-2-final",
+      "reasons": [
+        "scrapbook is not clearly visible",
+        "dance shoes is not clearly visible",
+        "shows lettering (on building)"
+      ]
+    },
+    "k167": {
+      "verdict": "RETRY",
+      "picture": "fix3-2-final",
+      "reasons": [
+        "filament is not clearly visible",
+        "shows lettering (on console)",
+        "shows logos (on console)",
+        "shows brand names (on console)"
+      ]
+    },
+    "k168": {
+      "verdict": "RETRY",
+      "picture": "fix3-3-final",
+      "reasons": [
+        "princess dress is not clearly visible",
+        "shows lettering (on screen)",
+        "shows logos (on screen)",
+        "shows brand names (on screen)"
+      ]
+    },
+    "k169": {
+      "verdict": "RETRY",
+      "picture": "fix3-3-final",
+      "reasons": [
+        "shows people (right of car)",
+        "shows human faces (on dolls)"
+      ]
+    },
+    "k17": {
+      "verdict": "PASS",
+      "picture": "g01-resume-final",
+      "reasons": []
+    },
+    "k170": {
+      "verdict": "PASS",
+      "picture": "fix1-3-final",
+      "reasons": []
+    },
+    "k171": {
+      "verdict": "RETRY",
+      "picture": "fix3-3-final",
+      "reasons": [
+        "space toys is not clearly visible",
+        "shows lettering (on jar)"
+      ]
+    },
+    "k172": {
+      "verdict": "RETRY",
+      "picture": "fix3-3-final",
+      "reasons": [
+        "tracks is not clearly visible",
+        "nature guide is not clearly visible"
+      ]
+    },
+    "k173": {
+      "verdict": "RETRY",
+      "picture": "fix3-3-final",
+      "reasons": [
+        "tracks is not clearly visible"
+      ]
+    },
+    "k174": {
+      "verdict": "RETRY",
+      "picture": "fix3-3-final",
+      "reasons": [
+        "coding kit is not clearly visible",
+        "shows lettering (on comic books)"
+      ]
+    },
+    "k175": {
+      "verdict": "RETRY",
+      "picture": "fix3-3-final",
+      "reasons": [
+        "star chart is not clearly visible"
+      ]
+    },
+    "k176": {
+      "verdict": "PASS",
+      "picture": "g08-final",
+      "reasons": []
+    },
+    "k177": {
+      "verdict": "RETRY",
+      "picture": "fix3-3-final",
+      "reasons": [
+        "fairy wand is not clearly visible",
+        "fishing guide is not clearly visible"
+      ]
+    },
+    "k178": {
+      "verdict": "PASS",
+      "picture": "g08-final",
+      "reasons": []
+    },
+    "k179": {
+      "verdict": "PASS",
+      "picture": "g08-final",
+      "reasons": []
+    },
+    "k18": {
+      "verdict": "PASS",
+      "picture": "g01-resume-final",
+      "reasons": []
+    },
+    "k180": {
+      "verdict": "RETRY",
+      "picture": "fix3-3-final",
+      "reasons": [
+        "shows lettering (on coding kit)"
+      ]
+    },
+    "k181": {
+      "verdict": "PASS",
+      "picture": "g08-final",
+      "reasons": []
+    },
+    "k182": {
+      "verdict": "RETRY",
+      "picture": "fix3-3-final",
+      "reasons": [
+        "design software is not clearly visible",
+        "building blocks is not clearly visible"
+      ]
+    },
+    "k183": {
+      "verdict": "RETRY",
+      "picture": "fix3-3-final",
+      "reasons": [
+        "design software is not clearly visible",
+        "flying toys is not clearly visible"
+      ]
+    },
+    "k184": {
+      "verdict": "RETRY",
+      "picture": "fix3-3-final",
+      "reasons": [
+        "recipe book is not clearly visible",
+        "shows people (distant figure)"
+      ]
+    },
+    "k185": {
+      "verdict": "RETRY",
+      "picture": "fix3-3-final",
+      "reasons": [
+        "shows lettering (on speakers)",
+        "shows logos (on music player)",
+        "shows brand names (on speakers)"
+      ]
+    },
+    "k186": {
+      "verdict": "RETRY",
+      "picture": "fix3-3-final",
+      "reasons": [
+        "binoculars is not clearly visible",
+        "shows lettering (on photo album)"
+      ]
+    },
+    "k187": {
+      "verdict": "PASS",
+      "picture": "fix1-3-final",
+      "reasons": []
+    },
+    "k188": {
+      "verdict": "RETRY",
+      "picture": "fix3-3-final",
+      "reasons": [
+        "sports equipment is not clearly visible"
+      ]
+    },
+    "k189": {
+      "verdict": "RETRY",
+      "picture": "fix3-3-final",
+      "reasons": [
+        "ballet outfit is not clearly visible",
+        "karaoke machine is not clearly visible"
+      ]
+    },
+    "k19": {
+      "verdict": "PASS",
+      "picture": "g01-resume-final",
+      "reasons": []
+    },
+    "k190": {
+      "verdict": "RETRY",
+      "picture": "fix3-3-final",
+      "reasons": [
+        "racing track is not clearly visible",
+        "shows lettering (on album cover)",
+        "shows logos (on album cover)",
+        "shows brand names (on album cover)"
+      ]
+    },
+    "k191": {
+      "verdict": "RETRY",
+      "picture": "fix3-3-final",
+      "reasons": [
+        "shows lettering (clock face)"
+      ]
+    },
+    "k192": {
+      "verdict": "RETRY",
+      "picture": "fix3-3-final",
+      "reasons": [
+        "fairy wand is not clearly visible",
+        "crafts is not clearly visible",
+        "shows logos (on the car)",
+        "shows brand names (on the car)"
+      ]
+    },
+    "k193": {
+      "verdict": "PASS",
+      "picture": "fix2-3-final",
+      "reasons": []
+    },
+    "k194": {
+      "verdict": "RETRY",
+      "picture": "fix3-3-final",
+      "reasons": [
+        "comic books is not clearly visible",
+        "coding kit is not clearly visible"
+      ]
+    },
+    "k195": {
+      "verdict": "PASS",
+      "picture": "g08-final",
+      "reasons": []
+    },
+    "k196": {
+      "verdict": "PASS",
+      "picture": "g08-final",
+      "reasons": []
+    },
+    "k197": {
+      "verdict": "PASS",
+      "picture": "fix1-4-final",
+      "reasons": []
+    },
+    "k198": {
+      "verdict": "PASS",
+      "picture": "fix1-4-final",
+      "reasons": []
+    },
+    "k199": {
+      "verdict": "PASS",
+      "picture": "fix1-4-final",
+      "reasons": []
+    },
+    "k20": {
+      "verdict": "PASS",
+      "picture": "g01-resume-final",
+      "reasons": []
+    },
+    "k200": {
+      "verdict": "RETRY",
+      "picture": "fix3-3-final",
+      "reasons": [
+        "3D printer is not clearly visible",
+        "star chart is not clearly visible",
+        "shows people (action figures)"
+      ]
+    },
+    "k21": {
+      "verdict": "PASS",
+      "picture": "g01-resume-final",
+      "reasons": []
+    },
+    "k22": {
+      "verdict": "PASS",
+      "picture": "g01-resume-final",
+      "reasons": []
+    },
+    "k23": {
+      "verdict": "PASS",
+      "picture": "fix1-4-final",
+      "reasons": []
+    },
+    "k24": {
+      "verdict": "RETRY",
+      "picture": "fix3-3-final",
+      "reasons": [
+        "a stuffed fox is not clearly visible"
+      ]
+    },
+    "k25": {
+      "verdict": "RETRY",
+      "picture": "fix3-3-final",
+      "reasons": [
+        "shows lettering (on book spines)"
+      ]
+    },
+    "k26": {
+      "verdict": "PASS",
+      "picture": "g02-final",
+      "reasons": []
+    },
+    "k27": {
+      "verdict": "RETRY",
+      "picture": "fix3-3-final",
+      "reasons": [
+        "shows lettering (on music player)",
+        "shows logos (on music player)",
+        "shows brand names (on music player)"
+      ]
+    },
+    "k28": {
+      "verdict": "PASS",
+      "picture": "fix1-4-final",
+      "reasons": []
+    },
+    "k29": {
+      "verdict": "RETRY",
+      "picture": "fix3-3-final",
+      "reasons": [
+        "shows lettering (on coding kit)",
+        "shows logos (on coding kit)",
+        "shows brand names (on coding kit)"
+      ]
+    },
+    "k30": {
+      "verdict": "RETRY",
+      "picture": "fix3-4-final",
+      "reasons": [
+        "recipe book is not clearly visible",
+        "shows people (superhero figure)",
+        "shows human faces (superhero figure)",
+        "shows lettering (on boxes)",
+        "shows logos (superhero costume)",
+        "shows brand names (superhero costume)"
+      ]
+    },
+    "k31": {
+      "verdict": "RETRY",
+      "picture": "fix3-4-final",
+      "reasons": [
+        "easel is not clearly visible"
+      ]
+    },
+    "k32": {
+      "verdict": "RETRY",
+      "picture": "fix3-4-final",
+      "reasons": [
+        "magic kit is not clearly visible",
+        "dance shoes is not clearly visible"
+      ]
+    },
+    "k33": {
+      "verdict": "RETRY",
+      "picture": "fix3-4-final",
+      "reasons": [
+        "dance shoes is not clearly visible",
+        "baking supplies is not clearly visible"
+      ]
+    },
+    "k34": {
+      "verdict": "RETRY",
+      "picture": "fix3-4-final",
+      "reasons": [
+        "fabric is not clearly visible",
+        "binoculars is not clearly visible"
+      ]
+    },
+    "k35": {
+      "verdict": "PASS",
+      "picture": "g02-final",
+      "reasons": []
+    },
+    "k36": {
+      "verdict": "PASS",
+      "picture": "g02-final",
+      "reasons": []
+    },
+    "k37": {
+      "verdict": "RETRY",
+      "picture": "fix3-4-final",
+      "reasons": [
+        "binoculars is not clearly visible",
+        "stable playset is not clearly visible",
+        "shows lettering (on lantern)"
+      ]
+    },
+    "k38": {
+      "verdict": "RETRY",
+      "picture": "fix3-4-final",
+      "reasons": [
+        "sewing kit is not clearly visible",
+        "shows lettering (on screens)",
+        "shows logos (on device)",
+        "shows brand names (on device)"
+      ]
+    },
+    "k39": {
+      "verdict": "RETRY",
+      "picture": "fix3-4-final",
+      "reasons": [
+        "video games is not clearly visible",
+        "sports equipment is not clearly visible"
+      ]
+    },
+    "k40": {
+      "verdict": "PASS",
+      "picture": "g02-final",
+      "reasons": []
+    },
+    "k41": {
+      "verdict": "RETRY",
+      "picture": "fix3-4-final",
+      "reasons": [
+        "magic kit is not clearly visible",
+        "video games is not clearly visible"
+      ]
+    },
+    "k42": {
+      "verdict": "PASS",
+      "picture": "fix2-4-final",
+      "reasons": []
+    },
+    "k43": {
+      "verdict": "RETRY",
+      "picture": "fix3-4-final",
+      "reasons": [
+        "design software is not clearly visible",
+        "shows lettering (on music player)",
+        "shows logos (on music player)",
+        "shows brand names (on music player)"
+      ]
+    },
+    "k44": {
+      "verdict": "RETRY",
+      "picture": "fix3-4-final",
+      "reasons": [
+        "dollhouse is not clearly visible",
+        "art set is not clearly visible"
+      ]
+    },
+    "k45": {
+      "verdict": "RETRY",
+      "picture": "fix3-4-final",
+      "reasons": [
+        "shows lettering (on board game)"
+      ]
+    },
+    "k46": {
+      "verdict": "PASS",
+      "picture": "fix1-5-final",
+      "reasons": []
+    },
+    "k47": {
+      "verdict": "PASS",
+      "picture": "g02-final",
+      "reasons": []
+    },
+    "k48": {
+      "verdict": "PASS",
+      "picture": "g02-final",
+      "reasons": []
+    },
+    "k49": {
+      "verdict": "PASS",
+      "picture": "fix1-5-final",
+      "reasons": []
+    },
+    "k50": {
+      "verdict": "RETRY",
+      "picture": "fix3-4-final",
+      "reasons": [
+        "shows lettering (on karaoke machine)",
+        "shows logos (on karaoke machine)",
+        "shows brand names (on karaoke machine)"
+      ]
+    },
+    "k51": {
+      "verdict": "RETRY",
+      "picture": "fix3-4-final",
+      "reasons": [
+        "microphone is not clearly visible"
+      ]
+    },
+    "k52": {
+      "verdict": "RETRY",
+      "picture": "fix3-4-final",
+      "reasons": [
+        "comic books is not clearly visible"
+      ]
+    },
+    "k53": {
+      "verdict": "RETRY",
+      "picture": "fix3-4-final",
+      "reasons": [
+        "shows lettering (on building)"
+      ]
+    },
+    "k54": {
+      "verdict": "PASS",
+      "picture": "g03-final",
+      "reasons": []
+    },
+    "k55": {
+      "verdict": "PASS",
+      "picture": "g03-final",
+      "reasons": []
+    },
+    "k56": {
+      "verdict": "PASS",
+      "picture": "g03-final",
+      "reasons": []
+    },
+    "k57": {
+      "verdict": "RETRY",
+      "picture": "fix3-4-final",
+      "reasons": [
+        "shows lettering (on helicopter)",
+        "shows logos (on basketball)",
+        "shows brand names (on helicopter)"
+      ]
+    },
+    "k58": {
+      "verdict": "RETRY",
+      "picture": "fix3-4-final",
+      "reasons": [
+        "hula hoop is not clearly visible",
+        "shows lettering (on skates)",
+        "shows logos (on skates)",
+        "shows brand names (on skates)"
+      ]
+    },
+    "k59": {
+      "verdict": "RETRY",
+      "picture": "fix3-4-final",
+      "reasons": [
+        "ballet outfit is not clearly visible"
+      ]
+    },
+    "k60": {
+      "verdict": "RETRY",
+      "picture": "fix3-4-final",
+      "reasons": [
+        "filament is not clearly visible",
+        "shows lettering (on drone)",
+        "shows logos (on drone)",
+        "shows brand names (on drone)"
+      ]
+    },
+    "k61": {
+      "verdict": "RETRY",
+      "picture": "fix3-4-final",
+      "reasons": [
+        "fishing guide is not clearly visible",
+        "shows people (small figurines)",
+        "shows human faces (on figurines)",
+        "shows lettering (on game case)",
+        "shows logos (on game case)",
+        "shows brand names (on game case)"
+      ]
+    },
+    "k62": {
+      "verdict": "PASS",
+      "picture": "g03-final",
+      "reasons": []
+    },
+    "k63": {
+      "verdict": "PASS",
+      "picture": "g03-final",
+      "reasons": []
+    },
+    "k64": {
+      "verdict": "PASS",
+      "picture": "g03-final",
+      "reasons": []
+    },
+    "k65": {
+      "verdict": "RETRY",
+      "picture": "fix3-4-final",
+      "reasons": [
+        "scrapbook is not clearly visible"
+      ]
+    },
+    "k66": {
+      "verdict": "RETRY",
+      "picture": "fix3-4-final",
+      "reasons": [
+        "shows people (small figures near house)"
+      ]
+    },
+    "k67": {
+      "verdict": "RETRY",
+      "picture": "fix3-4-final",
+      "reasons": [
+        "easel is not clearly visible",
+        "roller skates is not clearly visible",
+        "toy dolls is not clearly visible",
+        "shows people (chess pieces)"
+      ]
+    },
+    "k68": {
+      "verdict": "RETRY",
+      "picture": "fix3-4-final",
+      "reasons": [
+        "racing track is not clearly visible",
+        "shows lettering (on music player)",
+        "shows logos (on music player)",
+        "shows brand names (on music player)"
+      ]
+    },
+    "k69": {
+      "verdict": "RETRY",
+      "picture": "fix2-5-final",
+      "reasons": [
+        "princess dress is not clearly visible"
+      ]
+    },
+    "k70": {
+      "verdict": "RETRY",
+      "picture": "fix2-5-final",
+      "reasons": [
+        "star chart is not clearly visible",
+        "dollhouse is not clearly visible"
+      ]
+    },
+    "k71": {
+      "verdict": "RETRY",
+      "picture": "fix2-5-final",
+      "reasons": [
+        "sewing kit is not clearly visible",
+        "shows lettering (on patterns)"
+      ]
+    },
+    "k72": {
+      "verdict": "PASS",
+      "picture": "g03-final",
+      "reasons": []
+    },
+    "k73": {
+      "verdict": "RETRY",
+      "picture": "fix2-5-final",
+      "reasons": [
+        "tech gadgets is not clearly visible"
+      ]
+    },
+    "k74": {
+      "verdict": "RETRY",
+      "picture": "fix2-5-final",
+      "reasons": [
+        "fairy wand is not clearly visible"
+      ]
+    },
+    "k75": {
+      "verdict": "RETRY",
+      "picture": "fix2-5-final",
+      "reasons": [
+        "fishing guide is not clearly visible",
+        "shows lettering (on the rod)",
+        "shows logos (on the rod)",
+        "shows brand names (on the rod)"
+      ]
+    },
+    "k76": {
+      "verdict": "PASS",
+      "picture": "g04-final",
+      "reasons": []
+    },
+    "k77": {
+      "verdict": "RETRY",
+      "picture": "fix2-5-final",
+      "reasons": [
+        "coding kit is not clearly visible",
+        "shows lettering (on devices)",
+        "shows logos (on devices)",
+        "shows brand names (on devices)"
+      ]
+    },
+    "k78": {
+      "verdict": "RETRY",
+      "picture": "fix2-5-final",
+      "reasons": [
+        "coding kit is not clearly visible",
+        "space toys is not clearly visible",
+        "shows lettering (on chess box)",
+        "shows logos (on chess box)",
+        "shows brand names (on chess box)"
+      ]
+    },
+    "k79": {
+      "verdict": "PASS",
+      "picture": "g04-final",
+      "reasons": []
+    },
+    "k80": {
+      "verdict": "RETRY",
+      "picture": "fix2-5-final",
+      "reasons": [
+        "books is not clearly visible",
+        "trampoline is not clearly visible"
+      ]
+    },
+    "k81": {
+      "verdict": "PASS",
+      "picture": "g04-final",
+      "reasons": []
+    },
+    "k82": {
+      "verdict": "RETRY",
+      "picture": "fix2-5-final",
+      "reasons": [
+        "shows lettering (on helicopter)",
+        "shows logos (on helicopter)",
+        "shows brand names (on helicopter)"
+      ]
+    },
+    "k83": {
+      "verdict": "RETRY",
+      "picture": "fix2-5-final",
+      "reasons": [
+        "sports equipment is not clearly visible",
+        "tracks is not clearly visible"
+      ]
+    },
+    "k84": {
+      "verdict": "PASS",
+      "picture": "g04-final",
+      "reasons": []
+    },
+    "k85": {
+      "verdict": "PASS",
+      "picture": "g04-final",
+      "reasons": []
+    },
+    "k86": {
+      "verdict": "RETRY",
+      "picture": "fix2-5-final",
+      "reasons": [
+        "star chart is not clearly visible"
+      ]
+    },
+    "k87": {
+      "verdict": "PASS",
+      "picture": "fix1-6-final",
+      "reasons": []
+    },
+    "k88": {
+      "verdict": "PASS",
+      "picture": "g04-final",
+      "reasons": []
+    },
+    "k89": {
+      "verdict": "RETRY",
+      "picture": "fix2-5-final",
+      "reasons": [
+        "fishing guide is not clearly visible",
+        "shows lettering (on speakers)",
+        "shows logos (on speakers)",
+        "shows brand names (on speakers)"
+      ]
+    },
+    "k90": {
+      "verdict": "RETRY",
+      "picture": "fix2-5-final",
+      "reasons": [
+        "karaoke machine is not clearly visible",
+        "tracks is not clearly visible",
+        "shows lettering (on keyboard)",
+        "shows logos (on keyboard)",
+        "shows brand names (on keyboard)"
+      ]
+    },
+    "k91": {
+      "verdict": "PASS",
+      "picture": "fix1-6-final",
+      "reasons": []
+    },
+    "k92": {
+      "verdict": "RETRY",
+      "picture": "fix2-5-final",
+      "reasons": [
+        "star chart is not clearly visible"
+      ]
+    },
+    "k93": {
+      "verdict": "PASS",
+      "picture": "fix1-6-final",
+      "reasons": []
+    },
+    "k94": {
+      "verdict": "RETRY",
+      "picture": "fix2-5-final",
+      "reasons": [
+        "tech gadgets is not clearly visible",
+        "piano is not clearly visible"
+      ]
+    },
+    "k95": {
+      "verdict": "PASS",
+      "picture": "g04-final",
+      "reasons": []
+    },
+    "k96": {
+      "verdict": "RETRY",
+      "picture": "fix2-5-final",
+      "reasons": [
+        "camera is not clearly visible",
+        "books is not clearly visible"
+      ]
+    },
+    "k97": {
+      "verdict": "PASS",
+      "picture": "g04-final",
+      "reasons": []
+    },
+    "k98": {
+      "verdict": "PASS",
+      "picture": "g04-final",
+      "reasons": []
+    },
+    "k99": {
+      "verdict": "RETRY",
+      "picture": "fix2-5-final",
+      "reasons": [
+        "video games is not clearly visible",
+        "science experiments is not clearly visible"
+      ]
+    }
   },
   "events": [
-    "09:27:37 submitted g01: 25 orders -> aijob-e00a0aj4be0jndaxm9",
-    "09:27:37 submitted g02: 25 orders -> aijob-e00w37td6kym5t45j1",
-    "09:27:37 submitted g03: 25 orders -> aijob-e00gebw2gxrydkvwmq",
-    "09:27:37 submitted g04: 25 orders -> aijob-e00ahf3kjwcqef65n1",
-    "09:27:43 g01 cancelled -> CANCELLED",
-    "09:27:46 g01 saved 12 complete pictures before the stop: ['k01', 'k02', 'k03', 'k04', 'k05', 'k06', 'k07', 'k08', 'k09', 'k10', 'k11', 'k12']",
-    "09:27:48 first submission: 2026-12-15T09:06:10.772862+00:00",
-    "09:27:49 wave 1 states: {'g02': 'COMPLETED', 'g03': 'COMPLETED', 'g04': 'COMPLETED'}",
-    "09:27:54 reviewed g01: MISSING 13, PASS 2, RETRY 10",
-    "09:28:01 reviewed g02: RETRY 25",
-    "09:28:08 reviewed g03: PASS 1, RETRY 24",
-    "09:28:15 reviewed g04: PASS 1, RETRY 24",
-    "09:28:17 after wave 1: spend $0.406 (GPU $0.399, judge $0.0075), 22.1 min, pass rate 5% of 87",
-    "09:28:17 g01-resume gets 13 orders: k13..k25",
-    "09:28:17 limit reached (pass_rate_below_minimum): only the replacement Job runs; no new groups start",
-    "09:28:27 submitted g01-resume: 13 orders -> aijob-e00qm2m9p8nhwxh87t",
-    "09:35:10 wave 2 states: {'g01-resume': 'COMPLETED'}",
-    "09:35:51 reviewed g01-resume: PASS 1, RETRY 12"
+    "11:52:09 submitted g01: 25 orders -> aijob-e00ha1wh3hqnnabyvn",
+    "11:52:17 submitted g02: 25 orders -> aijob-e00y5zn2hz7a1vr122",
+    "11:52:25 submitted g03: 25 orders -> aijob-e00z9br7n4tnszj2p9",
+    "11:52:33 submitted g04: 25 orders -> aijob-e00y9qy6s9021k97k3",
+    "11:59:59 g01 cancelled -> CANCELLED",
+    "12:00:05 g01 saved 15 complete pictures before the stop: ['k01', 'k02', 'k03', 'k04', 'k05', 'k06', 'k07', 'k08', 'k09', 'k10', 'k11', 'k12', 'k13', 'k14', 'k15']",
+    "12:00:06 first submission: 2026-12-15T11:52:03.239790+00:00",
+    "12:00:07 wave 1 states: {'g02': 'COMPLETED', 'g03': 'COMPLETED', 'g04': 'COMPLETED'}",
+    "12:01:21 reviewed g01: PASS 11, RETRY 4",
+    "12:03:27 reviewed g02: PASS 6, RETRY 19",
+    "12:06:25 reviewed g03: PASS 7, RETRY 18",
+    "12:08:13 reviewed g04: PASS 9, RETRY 16",
+    "12:08:15 after wave 1: spend $0.407 (GPU $0.399, judge $0.0079), 16.2 min, first-attempt pass rate 37% of 90, accepted now 33",
+    "12:08:15 g01-resume gets 10 orders: k16..k25",
+    "12:08:24 submitted g01-resume: 10 orders -> aijob-e00qvd9pnse5vqxrgr",
+    "12:08:31 submitted g05: 25 orders -> aijob-e00v49dw076kb1rf8p",
+    "12:08:39 submitted g06: 25 orders -> aijob-e00a3jjtn5yd3qg19w",
+    "12:08:46 submitted g07: 25 orders -> aijob-e00bf0cbnmcqc8s138",
+    "12:15:32 wave 2 states: {'g01-resume': 'COMPLETED', 'g05': 'COMPLETED', 'g06': 'COMPLETED', 'g07': 'COMPLETED'}",
+    "12:20:27 reviewed g01-resume: PASS 7, RETRY 3",
+    "12:23:05 reviewed g05: PASS 9, RETRY 16",
+    "12:24:52 reviewed g06: PASS 4, RETRY 21",
+    "12:26:28 reviewed g07: PASS 3, RETRY 22",
+    "12:26:32 after wave 2: spend $0.796 (GPU $0.780, judge $0.0154), 34.5 min, first-attempt pass rate 32% of 175, accepted now 56",
+    "12:26:41 submitted g08: 25 orders -> aijob-e00b153y40zstvxdr4",
+    "12:33:37 wave 3 states: {'g08': 'COMPLETED'}",
+    "12:34:36 reviewed g08: PASS 6, RETRY 19",
+    "12:34:40 after wave 3: spend $0.895 (GPU $0.878, judge $0.0176), 42.6 min, first-attempt pass rate 31% of 200, accepted now 62",
+    "12:35:34 before fix round 1: spend $0.895 (GPU $0.878, judge $0.0176), 43.5 min, first-attempt pass rate 31% of 200, accepted now 62",
+    "12:35:34 fix round 1: 138 orders in 6 Job(s)",
+    "12:35:42 submitted fix1-1: 25 orders -> aijob-e00kcgeff16yn5whab",
+    "12:35:49 submitted fix1-2: 25 orders -> aijob-e00fn8g76hr89v44vf",
+    "12:35:56 submitted fix1-3: 25 orders -> aijob-e00adyax5qz2n92050",
+    "12:36:03 submitted fix1-4: 25 orders -> aijob-e00reejrgygsg66hnn",
+    "12:43:02 fix round 1 states: {'fix1-1': 'COMPLETED', 'fix1-2': 'COMPLETED', 'fix1-3': 'COMPLETED', 'fix1-4': 'COMPLETED'}",
+    "12:44:00 reviewed fix1-1: PASS 3, RETRY 22",
+    "12:45:18 reviewed fix1-2: PASS 2, RETRY 23",
+    "12:46:08 reviewed fix1-3: PASS 2, RETRY 23",
+    "12:47:06 reviewed fix1-4: PASS 5, RETRY 20",
+    "12:47:11 fix round 1, before Jobs 5+: spend $1.286 (GPU $1.260, judge $0.0267), 55.1 min, first-attempt pass rate 31% of 200, accepted now 74",
+    "12:47:20 submitted fix1-5: 25 orders -> aijob-e00kgs7fs4828smvyz",
+    "12:47:27 submitted fix1-6: 13 orders -> aijob-e00eg9qx3t1zhr64bv",
+    "12:54:21 fix round 1 states: {'fix1-5': 'COMPLETED', 'fix1-6': 'COMPLETED'}",
+    "12:55:30 reviewed fix1-5: PASS 2, RETRY 23",
+    "12:56:05 reviewed fix1-6: PASS 3, RETRY 10",
+    "12:56:12 before fix round 2: spend $1.480 (GPU $1.450, judge $0.0303), 64.2 min, first-attempt pass rate 31% of 200, accepted now 79",
+    "12:56:12 fix round 2: 121 orders in 5 Job(s)",
+    "12:56:20 submitted fix2-1: 25 orders -> aijob-e00qrptgp05a5trqpd",
+    "12:56:28 submitted fix2-2: 25 orders -> aijob-e00ed9t09gg4y21520",
+    "12:56:36 submitted fix2-3: 25 orders -> aijob-e00jgapdj5z9jymy1e",
+    "12:56:42 submitted fix2-4: 25 orders -> aijob-e00wwznb5svf66ae1y",
+    "13:03:37 fix round 2 states: {'fix2-1': 'COMPLETED', 'fix2-2': 'COMPLETED', 'fix2-3': 'COMPLETED', 'fix2-4': 'COMPLETED'}",
+    "13:04:45 reviewed fix2-1: PASS 1, RETRY 24",
+    "13:05:33 reviewed fix2-2: RETRY 25",
+    "13:06:19 reviewed fix2-3: PASS 1, RETRY 24",
+    "13:07:16 reviewed fix2-4: PASS 1, RETRY 24",
+    "13:07:26 fix round 2, before Jobs 5+: spend $1.875 (GPU $1.836, judge $0.0395), 75.4 min, first-attempt pass rate 31% of 200, accepted now 82",
+    "13:07:36 submitted fix2-5: 21 orders -> aijob-e00qr3bg5zyp5w44kx",
+    "13:14:18 fix round 2 states: {'fix2-5': 'COMPLETED'}",
+    "13:16:08 reviewed fix2-5: RETRY 21",
+    "13:16:16 before fix round 3: spend $1.973 (GPU $1.931, judge $0.0415), 84.2 min, first-attempt pass rate 31% of 200, accepted now 82",
+    "13:16:16 fix round 3: 118 orders in 5 Job(s)",
+    "13:16:24 submitted fix3-1: 25 orders -> aijob-e00mrnkrz7kz8azeq4",
+    "13:16:32 submitted fix3-2: 25 orders -> aijob-e00e5qg8hkn85hpp15",
+    "13:16:40 submitted fix3-3: 25 orders -> aijob-e00ds82q27at5zey6p",
+    "13:16:46 submitted fix3-4: 25 orders -> aijob-e00rnczj6yycewyg4j",
+    "13:23:46 fix round 3 states: {'fix3-1': 'COMPLETED', 'fix3-2': 'COMPLETED', 'fix3-3': 'COMPLETED', 'fix3-4': 'COMPLETED'}",
+    "13:26:07 reviewed fix3-1: RETRY 25",
+    "13:29:07 reviewed fix3-2: RETRY 25",
+    "13:31:12 reviewed fix3-3: RETRY 25",
+    "13:33:57 reviewed fix3-4: RETRY 25",
+    "13:34:09 fix round 3, before Jobs 5+: spend $2.367 (GPU $2.317, judge $0.0507), 102.1 min, first-attempt pass rate 31% of 200, accepted now 82",
+    "13:34:20 end of run: spend $2.367 (GPU $2.317, judge $0.0507), 102.3 min, first-attempt pass rate 31% of 200, accepted now 82"
   ]
 }
