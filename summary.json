@@ -1,0 +1,47 @@
+{
+  "records": 200,
+  "completed_records": 100,
+  "outcome": "pass_rate_below_minimum: stopped after wave 1 (5 of 100 reviewed pictures passed, floor 50%); the interrupted group was recovered; groups g05, g06, g07, g08 were not started",
+  "job_ids": [
+    "aijob-e00a0aj4be0jndaxm9",
+    "aijob-e00w37td6kym5t45j1",
+    "aijob-e00gebw2gxrydkvwmq",
+    "aijob-e00ahf3kjwcqef65n1",
+    "aijob-e00qm2m9p8nhwxh87t"
+  ],
+  "peak_parallel_jobs": 4,
+  "actual_wall_min": 30.0,
+  "total_cost_usd": 0.5037,
+  "accepted_illustrations": 5,
+  "reviewed_illustrations": 100,
+  "completed_before_interruption": [
+    "k01",
+    "k02",
+    "k03",
+    "k04",
+    "k05",
+    "k06",
+    "k07",
+    "k08",
+    "k09",
+    "k10",
+    "k11",
+    "k12"
+  ],
+  "generated_on_resume": [
+    "k13",
+    "k14",
+    "k15",
+    "k16",
+    "k17",
+    "k18",
+    "k19",
+    "k20",
+    "k21",
+    "k22",
+    "k23",
+    "k24",
+    "k25"
+  ],
+  "regenerated_count": 0
+}
